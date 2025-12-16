@@ -1,0 +1,13 @@
+TrafficLight.c:10:6:setRedLed1	8	static
+TrafficLight.c:22:6:setYellowLed1	8	static
+TrafficLight.c:34:6:setGreenLed1	8	static
+TrafficLight.c:46:6:setRedLed2	8	static
+TrafficLight.c:58:6:setYellowLed2	8	static
+TrafficLight.c:70:6:setGreenLed2	8	static
+TrafficLight.c:83:6:toggleRed1	8	static
+TrafficLight.c:86:6:toggleYellow1	8	static
+TrafficLight.c:89:6:toggleGreen1	8	static
+TrafficLight.c:92:6:toggleRed2	8	static
+TrafficLight.c:95:6:toggleYellow2	8	static
+TrafficLight.c:98:6:toggleGreen2	8	static
+TrafficLight.c:102:6:clearAllLed	8	static
